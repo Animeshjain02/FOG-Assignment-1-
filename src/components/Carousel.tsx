@@ -25,7 +25,7 @@ const Carousel = () => {
     }
   };
 
-  const handleCardClick = (id: string, index: number) => {
+  const handleCardClick = (_id: string, index: number) => {
     if (index !== currentIndex) {
       setCurrentIndex(index);
     }
