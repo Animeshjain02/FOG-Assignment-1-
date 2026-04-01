@@ -29,3 +29,20 @@ body::after {
     }
   }
 }
+
+/* Swiper Custom Pagination */
+.custom-pagination .swiper-pagination-bullet {
+  background: rgba(255, 255, 255, 0.2);
+  width: 12px;
+  height: 12px;
+  opacity: 1;
+  transition: all 0.3s ease;
+  border-radius: 999px;
+  margin: 0 6px !important;
+}
+
+.custom-pagination .swiper-pagination-bullet-active {
+  background: #10b981; /* emerald-500 */
+  width: 32px;
+  box-shadow: 0 0 10px rgba(16, 185, 129, 0.5);
+}
